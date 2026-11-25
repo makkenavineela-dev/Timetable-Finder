@@ -8,6 +8,7 @@ frontend/                    the web page (HTML, CSS, JavaScript - no build step
 backend/                     the API (Node.js + Express) that reads Neo4j; it also serves the page
 neo4j/                       the database scripts: schema, cluster E data (3rd and 5th semester), queries
 local-neo4j/                 the project's own Neo4j database (Neo4j Community 5.26, data already loaded)
+generator/                   builds new semester timetables with CP-SAT (6th semester, 6A-6V) - see generator/README.md
 ```
 
 ## Start it

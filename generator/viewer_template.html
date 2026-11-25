@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semester Timetables</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1d2430; --muted: #5d6675; --line: #d9dde3;
+    --head: #1f3864; --head-text: #ffffff; --brk: #eceef1;
+    --L: #dcebfa; --T: #e4f4dd; --P: #fde9d2; --E: #ede1f7; --A: #eeeeee;
+    --ok: #2e7d32; --bad: #c62828; --accent: #1f5fbf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14171c; --panel: #1c2027; --text: #e6e9ee; --muted: #9aa3b2; --line: #333a45;
+      --head: #2a3b5c; --brk: #23272f;
+      --L: #213a55; --T: #26422a; --P: #4a3420; --E: #3b2c4d; --A: #2d3139;
+      --ok: #7bc67f; --bad: #ef7d7d; --accent: #7fb0ff;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171c; --panel: #1c2027; --text: #e6e9ee; --muted: #9aa3b2; --line: #333a45;
+    --head: #2a3b5c; --brk: #23272f;
+    --L: #213a55; --T: #26422a; --P: #4a3420; --E: #3b2c4d; --A: #2d3139;
+    --ok: #7bc67f; --bad: #ef7d7d; --accent: #7fb0ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 16px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  h1 { margin: 0 0 4px; font-size: 20px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+  .bar button, .bar select { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line);
+    background: var(--panel); color: var(--text); cursor: pointer; }
+  .bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  main { padding: 16px; max-width: 1300px; margin: 0 auto; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 16px; }
+  .card h2 { margin: 0 0 10px; font-size: 16px; }
+  .scroll { overflow-x: auto; }
+  table.tt { border-collapse: collapse; width: 100%; min-width: 860px; table-layout: fixed; }
+  table.tt th, table.tt td { border: 1px solid var(--line); text-align: center; padding: 4px; font-size: 12.5px; height: 44px; }
+  table.tt th { background: var(--head); color: var(--head-text); font-weight: 600; font-size: 11.5px; height: 36px; }
+  table.tt th.day, table.tt td.day { width: 56px; font-weight: 600; }
+  table.tt td.day { background: var(--panel); }
+  table.tt .brk { width: 34px; background: var(--brk); color: var(--muted); font-size: 10px; writing-mode: vertical-rl; }
+  td.L { background: var(--L); } td.T { background: var(--T); } td.P { background: var(--P); }
+  td.E { background: var(--E); font-weight: 600; } td.A { background: var(--A); font-style: italic; }
+  td.lock { outline: 2px dashed var(--accent); outline-offset: -3px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+  .legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px;
+    margin-right: 5px; vertical-align: -2px; background: var(--sw); border: 1px solid var(--line); }
+  .checks div { padding: 3px 0; }
+  .ok { color: var(--ok); font-weight: 600; } .bad { color: var(--bad); font-weight: 600; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+  .stat { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  .stat b { display: block; font-size: 20px; }
+  .stat small { color: var(--muted); }
+  table.load td { font-variant-numeric: tabular-nums; }
+  @media (max-width: 600px) { header, main { padding: 12px 16px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Timetables</h1>
+  <div class="sub" id="subtitle"></div>
+  <div class="bar" id="views"></div>
+  <div class="bar" id="filters"></div>
+</header>
+<main id="main"></main>
+<script>
+const DATA = /*__DATA__*/null;
+const M = DATA.meta;
+const days = M.days.map(d => d.id);
+const breaks = Object.fromEntries((M.breaks || []).map(b => [b.after, b]));
+const typeName = {L: "Lecture", T: "Tutorial", P: "Lab", E: "Fixed (PE)", A: "Activity"};
+let view = "section", cluster = "ALL", section = M.sections[0].id;
+try { const s = JSON.parse(localStorage.getItem("tt-view") || "{}"); view = s.view || view; cluster = s.cluster || cluster; section = s.section || section; } catch (e) {}
+
+document.getElementById("title").textContent = `Semester ${M.semester} timetables`;
+document.getElementById("subtitle").textContent =
+  `${M.sections.length} sections, ${Object.keys(M.clusters).length} clusters - generated ${M.generated} - solver ${M.solver.status} in ${M.solver.seconds}s - subjects and times only (no faculty or rooms)`;
+
+function save() { try { localStorage.setItem("tt-view", JSON.stringify({view, cluster, section})); } catch (e) {} }
+function el(tag, attrs = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) { if (k === "class") e.className = v; else if (k.startsWith("on")) e[k] = v; else e.setAttribute(k, v); }
+  for (const k of kids) e.append(k);
+  return e;
+}
+function sectionsShown() { return M.sections.filter(s => cluster === "ALL" || s.cluster === cluster); }
+
+function headerRow() {
+  const tr = el("tr", {}, el("th", {class: "day"}, "Day"));
+  for (const p of M.periods) {
+    tr.append(el("th", {}, `${p.start}-${p.end}`));
+    if (breaks[p.n]) tr.append(el("th", {class: "brk"}, breaks[p.n].label));
+  }
+  return tr;
+}
+
+function grid(secId) {
+  const mine = DATA.classes.filter(c => c.section === secId);
+  const t = el("table", {class: "tt"});
+  t.append(el("thead", {}, headerRow()));
+  const tb = el("tbody");
+  days.forEach((d, di) => {
+    const tr = el("tr", {}, el("td", {class: "day"}, d));
+    let skip = 0;
+    for (const p of M.periods) {
+      if (skip > 0) { skip--; } else {
+        const c = mine.find(x => x.day === d && x.periods[0] === p.n);
+        if (c) {
+          const td = el("td", {class: c.type + (c.locked ? " lock" : ""), colspan: String(c.periods.length + c.periods.slice(0, -1).filter(q => breaks[q]).length),
+                                title: `${c.name} - ${typeName[c.type]} ${c.start}-${c.end}${c.locked ? " (locked)" : ""}`}, c.label);
+          tr.append(td);
+          skip = c.periods.length - 1;
+        } else tr.append(el("td"));
+      }
+      if (breaks[p.n] && skip === 0) {
+        tr.append(di === 0 ? el("td", {class: "brk", rowspan: String(days.length)}, breaks[p.n].label) : document.createTextNode(""));
+      }
+    }
+    tb.append(tr);
+  });
+  t.append(tb);
+  return el("div", {class: "scroll"}, t);
+}
+
+function legend() {
+  const lg = el("div", {class: "legend"});
+  for (const [k, v] of Object.entries(typeName)) { const s = el("span", {}, v); s.style.setProperty("--sw", `var(--${k})`); lg.append(s); }
+  lg.append(el("span", {style: "--sw: transparent"}, "dashed = locked by hand"));
+  return lg;
+}
+
+function renderControls() {
+  const views = document.getElementById("views"); views.innerHTML = "";
+  for (const [k, label] of [["section", "One section"], ["cluster", "Whole cluster"], ["load", "Period load"], ["report", "Check report"]]) {
+    views.append(el("button", {class: view === k ? "on" : "", onclick: () => { view = k; save(); render(); }}, label));
+  }
+  const f = document.getElementById("filters"); f.innerHTML = "";
+  if (view === "report") return;
+  f.append(el("span", {class: "sub"}, "Cluster:"));
+  for (const c of ["ALL", ...Object.keys(M.clusters)]) {
+    f.append(el("button", {class: cluster === c ? "on" : "", onclick: () => {
+      cluster = c; if (!sectionsShown().some(s => s.id === section)) section = sectionsShown()[0].id; save(); render(); }}, c === "ALL" ? "All" : c));
+  }
+  if (view === "section") {
+    const sel = el("select", {onchange: e => { section = e.target.value; save(); render(); }});
+    for (const s of sectionsShown()) { const o = el("option", {value: s.id}, `${s.id}  (${s.cluster_code})`); if (s.id === section) o.selected = true; sel.append(o); }
+    f.append(el("span", {class: "sub"}, "Section:"), sel);
+  }
+}
+
+function render() {
+  renderControls();
+  const main = document.getElementById("main"); main.innerHTML = "";
+  if (view === "section" || view === "cluster") {
+    const list = view === "section" ? M.sections.filter(s => s.id === section) : sectionsShown();
+    for (const s of list) {
+      main.append(el("div", {class: "card"}, el("h2", {}, `CLASS: ${s.cluster_code} [${s.id}] - cluster ${s.cluster}`), grid(s.id), legend()));
+    }
+    const courses = el("div", {class: "card"}, el("h2", {}, "Courses"));
+    for (const c of M.courses.filter(c => c.schedule !== false)) courses.append(el("div", {}, `${c.short} - ${c.name} (${c.L}-${c.T}-${c.P}) [${c.code}]`));
+    for (const f of M.fixed_common_slots) courses.append(el("div", {}, `${f.short} - ${f.name} - fixed for every section: ${f.slots.map(s => s[0] + " P" + s[1]).join(", ")}`));
+    main.append(courses);
+  } else if (view === "load") {
+    const secs = new Set(sectionsShown().map(s => s.id));
+    for (const [title, test] of [["Sections in a lab", c => c.type === "P"], ["Sections in any class", c => true]]) {
+      const t = el("table", {class: "tt load"});
+      t.append(el("thead", {}, headerRow()));
+      const tb = el("tbody");
+      for (const d of days) {
+        const tr = el("tr", {}, el("td", {class: "day"}, d));
+        for (const p of M.periods) {
+          const n = DATA.classes.filter(c => secs.has(c.section) && c.day === d && c.periods.includes(p.n) && test(c)).length;
+          const td = el("td", {}, n ? String(n) : "");
+          if (n) td.style.background = `color-mix(in srgb, var(--accent) ${Math.min(70, 8 + n * 60 / secs.size)}%, transparent)`;
+          tr.append(td);
+          if (breaks[p.n]) tr.append(el("td", {class: "brk"}, ""));
+        }
+        tb.append(tr);
+      }
+      t.append(tb);
+      main.append(el("div", {class: "card"}, el("h2", {}, `${title} (${cluster === "ALL" ? "all clusters" : "cluster " + cluster}, ${secs.size} sections)`), el("div", {class: "scroll"}, t)));
+    }
+  } else {
+    const st = el("div", {class: "stats"});
+    for (const [k, v] of Object.entries(M.stats)) st.append(el("div", {class: "stat"}, el("b", {}, String(v)), el("small", {}, k.replaceAll("_", " "))));
+    const ch = el("div", {class: "checks"});
+    for (const c of M.checks) ch.append(el("div", {}, el("span", {class: c.ok ? "ok" : "bad"}, c.ok ? "OK  " : `FAIL (${c.count})  `), c.rule, c.ok ? "" : ": " + c.problems.join("; ")));
+    main.append(el("div", {class: "card"}, el("h2", {}, "Hard rules"), ch));
+    main.append(el("div", {class: "card"}, el("h2", {}, "Quality"), st));
+    const cl = el("div", {class: "card"}, el("h2", {}, "Clusters"));
+    for (const [c, letters] of Object.entries(M.clusters)) cl.append(el("div", {}, `Cluster ${c}: ${M.sections.filter(s => s.cluster === c).map(s => s.id).join(", ")}`));
+    main.append(cl);
+  }
+}
+render();
+</script>
+</body>
+</html>

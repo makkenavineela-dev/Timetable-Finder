@@ -1,0 +1,9143 @@
+{
+ "meta": {
+  "semester": "6",
+  "generated": "2026-11-25 22:12",
+  "solver": {
+   "status": "OPTIMAL",
+   "objective": 22.0,
+   "best_bound": 22.0,
+   "seconds": 10.0,
+   "variables": 7788
+  },
+  "stats": {
+   "sections": 22,
+   "classes": 396,
+   "free_periods_between_classes": 0,
+   "periods_on_saturday": 0,
+   "periods_before_11_15": 0,
+   "periods_after_16_45": 0,
+   "max_sections_in_labs_at_once": 6
+  },
+  "days": [
+   {
+    "id": "MON",
+    "name": "Monday",
+    "working": true,
+    "penalty": 0
+   },
+   {
+    "id": "TUE",
+    "name": "Tuesday",
+    "working": true,
+    "penalty": 0
+   },
+   {
+    "id": "WED",
+    "name": "Wednesday",
+    "working": true,
+    "penalty": 0
+   },
+   {
+    "id": "THU",
+    "name": "Thursday",
+    "working": true,
+    "penalty": 0
+   },
+   {
+    "id": "FRI",
+    "name": "Friday",
+    "working": true,
+    "penalty": 0
+   },
+   {
+    "id": "SAT",
+    "name": "Saturday",
+    "working": true,
+    "penalty": 6
+   }
+  ],
+  "periods": [
+   {
+    "n": 1,
+    "start": "08:00",
+    "end": "08:55",
+    "penalty": 12
+   },
+   {
+    "n": 2,
+    "start": "08:55",
+    "end": "09:50",
+    "penalty": 10
+   },
+   {
+    "n": 3,
+    "start": "09:50",
+    "end": "10:45",
+    "penalty": 6
+   },
+   {
+    "n": 4,
+    "start": "11:15",
+    "end": "12:10",
+    "penalty": 0
+   },
+   {
+    "n": 5,
+    "start": "12:10",
+    "end": "13:05",
+    "penalty": 0
+   },
+   {
+    "n": 6,
+    "start": "13:05",
+    "end": "14:00",
+    "penalty": 0
+   },
+   {
+    "n": 7,
+    "start": "14:55",
+    "end": "15:50",
+    "penalty": 0
+   },
+   {
+    "n": 8,
+    "start": "15:50",
+    "end": "16:45",
+    "penalty": 1
+   },
+   {
+    "n": 9,
+    "start": "16:45",
+    "end": "17:40",
+    "penalty": 12
+   }
+  ],
+  "breaks": [
+   {
+    "after": 3,
+    "label": "TEA",
+    "start": "10:45",
+    "end": "11:15"
+   },
+   {
+    "after": 6,
+    "label": "LUNCH",
+    "start": "14:00",
+    "end": "14:55"
+   }
+  ],
+  "sections": [
+   {
+    "id": "6A",
+    "letter": "A",
+    "cluster": "E",
+    "cluster_code": "6E1"
+   },
+   {
+    "id": "6B",
+    "letter": "B",
+    "cluster": "D",
+    "cluster_code": "6D1"
+   },
+   {
+    "id": "6C",
+    "letter": "C",
+    "cluster": "C",
+    "cluster_code": "6C1"
+   },
+   {
+    "id": "6D",
+    "letter": "D",
+    "cluster": "B",
+    "cluster_code": "6B1"
+   },
+   {
+    "id": "6E",
+    "letter": "E",
+    "cluster": "A",
+    "cluster_code": "6A1"
+   },
+   {
+    "id": "6F",
+    "letter": "F",
+    "cluster": "A",
+    "cluster_code": "6A2"
+   },
+   {
+    "id": "6G",
+    "letter": "G",
+    "cluster": "B",
+    "cluster_code": "6B2"
+   },
+   {
+    "id": "6H",
+    "letter": "H",
+    "cluster": "C",
+    "cluster_code": "6C2"
+   },
+   {
+    "id": "6I",
+    "letter": "I",
+    "cluster": "D",
+    "cluster_code": "6D2"
+   },
+   {
+    "id": "6J",
+    "letter": "J",
+    "cluster": "E",
+    "cluster_code": "6E2"
+   },
+   {
+    "id": "6K",
+    "letter": "K",
+    "cluster": "E",
+    "cluster_code": "6E3"
+   },
+   {
+    "id": "6L",
+    "letter": "L",
+    "cluster": "D",
+    "cluster_code": "6D3"
+   },
+   {
+    "id": "6M",
+    "letter": "M",
+    "cluster": "C",
+    "cluster_code": "6C3"
+   },
+   {
+    "id": "6N",
+    "letter": "N",
+    "cluster": "B",
+    "cluster_code": "6B3"
+   },
+   {
+    "id": "6O",
+    "letter": "O",
+    "cluster": "A",
+    "cluster_code": "6A3"
+   },
+   {
+    "id": "6P",
+    "letter": "P",
+    "cluster": "A",
+    "cluster_code": "6A4"
+   },
+   {
+    "id": "6Q",
+    "letter": "Q",
+    "cluster": "B",
+    "cluster_code": "6B4"
+   },
+   {
+    "id": "6R",
+    "letter": "R",
+    "cluster": "C",
+    "cluster_code": "6C4"
+   },
+   {
+    "id": "6S",
+    "letter": "S",
+    "cluster": "D",
+    "cluster_code": "6D4"
+   },
+   {
+    "id": "6T",
+    "letter": "T",
+    "cluster": "E",
+    "cluster_code": "6E4"
+   },
+   {
+    "id": "6U",
+    "letter": "U",
+    "cluster": "D",
+    "cluster_code": "6D5"
+   },
+   {
+    "id": "6V",
+    "letter": "V",
+    "cluster": "B",
+    "cluster_code": "6B5"
+   }
+  ],
+  "clusters": {
+   "A": [
+    "E",
+    "F",
+    "O",
+    "P"
+   ],
+   "B": [
+    "D",
+    "G",
+    "N",
+    "Q",
+    "V"
+   ],
+   "C": [
+    "C",
+    "H",
+    "M",
+    "R"
+   ],
+   "D": [
+    "B",
+    "I",
+    "L",
+    "S",
+    "U"
+   ],
+   "E": [
+    "A",
+    "J",
+    "K",
+    "T"
+   ]
+  },
+  "courses": [
+   {
+    "code": "23CS6PCCCT",
+    "short": "CC",
+    "name": "Cloud Computing",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "schedule": true
+   },
+   {
+    "code": "23CS6PCBDA",
+    "short": "BDA",
+    "name": "Big Data Analytics",
+    "L": 3,
+    "T": 0,
+    "P": 1,
+    "schedule": true
+   },
+   {
+    "code": "23CS6PCMAL",
+    "short": "ML",
+    "name": "Machine Learning",
+    "L": 3,
+    "T": 0,
+    "P": 1,
+    "schedule": true
+   },
+   {
+    "code": "23CS6AERMI",
+    "short": "RMI",
+    "name": "Research Methodology and IPR",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "schedule": true
+   }
+  ],
+  "fixed_common_slots": [
+   {
+    "code": "23CS6PEXXX",
+    "short": "PE",
+    "label": "PE (ACN / BLC / CVI)",
+    "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+    "slots": [
+     [
+      "WED",
+      4
+     ],
+     [
+      "THU",
+      6
+     ],
+     [
+      "FRI",
+      6
+     ]
+    ]
+   }
+  ],
+  "activities": [
+   {
+    "code": "SEMINAR",
+    "short": "SEM",
+    "label": "Seminar / Workshop / Proctor Meet",
+    "classes": 1,
+    "length": 1
+   }
+  ],
+  "checks": [
+   {
+    "rule": "Every course gets its weekly L-T-P classes",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "A section has at most one class per period",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "Fixed PE slots are the same for every section and nothing else is there",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "2-period classes are back to back and never cross tea or lunch",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "Only working days and allowed periods",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "At most 1 class of the same course and type per day",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "At most 6 periods a day per section",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "Same course class in one period: within the per-period limit",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "At most 6 sections in labs at once",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   },
+   {
+    "rule": "Locked (hand-placed) classes are where you put them",
+    "ok": true,
+    "problems": [],
+    "count": 0
+   }
+  ]
+ },
+ "classes": [
+  {
+   "key": [
+    "6A",
+    "ML",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "BDA",
+    "P"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "CC",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "CC",
+    "T"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "BDA",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "SEM",
+    "A"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "PE",
+    "E"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6A",
+    "RMI",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "CC",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "ML",
+    "P"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "BDA",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "RMI",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "PE",
+    "E"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6A",
+    "ML",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "BDA",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "RMI",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6A",
+    "PE",
+    "E"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6A",
+    "ML",
+    "L"
+   ],
+   "section": "6A",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "ML",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "BDA",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "CC",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "RMI",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "SEM",
+    "A"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "BDA",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "RMI",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "CC",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "PE",
+    "E"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6B",
+    "CC",
+    "T"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "ML",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "BDA",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "ML",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "PE",
+    "E"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6B",
+    "RMI",
+    "L"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "ML",
+    "P"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6B",
+    "PE",
+    "E"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6B",
+    "BDA",
+    "P"
+   ],
+   "section": "6B",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "CC",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "ML",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "RMI",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "BDA",
+    "P"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "ML",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "CC",
+    "T"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "BDA",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "PE",
+    "E"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6C",
+    "ML",
+    "P"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "CC",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "ML",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "RMI",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "PE",
+    "E"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6C",
+    "BDA",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "BDA",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "RMI",
+    "L"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6C",
+    "PE",
+    "E"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6C",
+    "SEM",
+    "A"
+   ],
+   "section": "6C",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "BDA",
+    "P"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "CC",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "RMI",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "SEM",
+    "A"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "ML",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "BDA",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "RMI",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "PE",
+    "E"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6D",
+    "CC",
+    "T"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "ML",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "BDA",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "CC",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "PE",
+    "E"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6D",
+    "ML",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "RMI",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "BDA",
+    "L"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6D",
+    "PE",
+    "E"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6D",
+    "ML",
+    "P"
+   ],
+   "section": "6D",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "CC",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "RMI",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "ML",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "SEM",
+    "A"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "ML",
+    "P"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "BDA",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "CC",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "PE",
+    "E"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6E",
+    "BDA",
+    "P"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "RMI",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "ML",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    8
+   ],
+   "start": "15:50",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "CC",
+    "T"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "PE",
+    "E"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6E",
+    "BDA",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "RMI",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "BDA",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6E",
+    "PE",
+    "E"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6E",
+    "ML",
+    "L"
+   ],
+   "section": "6E",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "ML",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "CC",
+    "T"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "BDA",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "CC",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "RMI",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "ML",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "BDA",
+    "P"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "PE",
+    "E"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6F",
+    "ML",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "BDA",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "SEM",
+    "A"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "RMI",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "BDA",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "PE",
+    "E"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6F",
+    "CC",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "ML",
+    "P"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6F",
+    "PE",
+    "E"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6F",
+    "RMI",
+    "L"
+   ],
+   "section": "6F",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "RMI",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "BDA",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "ML",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "CC",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "ML",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "BDA",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "RMI",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "CC",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "PE",
+    "E"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6G",
+    "RMI",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "BDA",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "ML",
+    "L"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "CC",
+    "T"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "PE",
+    "E"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6G",
+    "SEM",
+    "A"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "BDA",
+    "P"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6G",
+    "PE",
+    "E"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6G",
+    "ML",
+    "P"
+   ],
+   "section": "6G",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "SEM",
+    "A"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "BDA",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "ML",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "CC",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "CC",
+    "T"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "BDA",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "RMI",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "PE",
+    "E"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6H",
+    "ML",
+    "P"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "BDA",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "RMI",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "ML",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "PE",
+    "E"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6H",
+    "BDA",
+    "P"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "ML",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "CC",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6H",
+    "PE",
+    "E"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6H",
+    "RMI",
+    "L"
+   ],
+   "section": "6H",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "RMI",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "ML",
+    "P"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "BDA",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "RMI",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "BDA",
+    "P"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "ML",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "PE",
+    "E"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6I",
+    "CC",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "ML",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "RMI",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "BDA",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    8
+   ],
+   "start": "15:50",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "ML",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "BDA",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "PE",
+    "E"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6I",
+    "CC",
+    "L"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "CC",
+    "T"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6I",
+    "PE",
+    "E"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6I",
+    "SEM",
+    "A"
+   ],
+   "section": "6I",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "BDA",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "CC",
+    "T"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "ML",
+    "P"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "BDA",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "RMI",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "CC",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "ML",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "PE",
+    "E"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6J",
+    "ML",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "RMI",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "SEM",
+    "A"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "BDA",
+    "P"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "PE",
+    "E"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6J",
+    "CC",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "ML",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "BDA",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6J",
+    "PE",
+    "E"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6J",
+    "RMI",
+    "L"
+   ],
+   "section": "6J",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "BDA",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "CC",
+    "T"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "RMI",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "CC",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "BDA",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "RMI",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "ML",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "PE",
+    "E"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6K",
+    "BDA",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "CC",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "ML",
+    "P"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "ML",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "RMI",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "PE",
+    "E"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6K",
+    "SEM",
+    "A"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "BDA",
+    "P"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6K",
+    "PE",
+    "E"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6K",
+    "ML",
+    "L"
+   ],
+   "section": "6K",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "BDA",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "ML",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "RMI",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "SEM",
+    "A"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "ML",
+    "P"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "CC",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "RMI",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "PE",
+    "E"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6L",
+    "CC",
+    "T"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "BDA",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "ML",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "BDA",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "PE",
+    "E"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6L",
+    "RMI",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "BDA",
+    "P"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "PE",
+    "E"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6L",
+    "CC",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6L",
+    "ML",
+    "L"
+   ],
+   "section": "6L",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    8
+   ],
+   "start": "15:50",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "CC",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "BDA",
+    "P"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "ML",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "SEM",
+    "A"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "RMI",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "CC",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "BDA",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "PE",
+    "E"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6M",
+    "ML",
+    "P"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "BDA",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "BDA",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "RMI",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "PE",
+    "E"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6M",
+    "ML",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "ML",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "RMI",
+    "L"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6M",
+    "PE",
+    "E"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6M",
+    "CC",
+    "T"
+   ],
+   "section": "6M",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "SEM",
+    "A"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "RMI",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "ML",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "CC",
+    "T"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "ML",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "RMI",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "CC",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "BDA",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "PE",
+    "E"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6N",
+    "BDA",
+    "P"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "CC",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "ML",
+    "P"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "PE",
+    "E"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6N",
+    "BDA",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "BDA",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "RMI",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6N",
+    "PE",
+    "E"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6N",
+    "ML",
+    "L"
+   ],
+   "section": "6N",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "BDA",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "ML",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "CC",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "RMI",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "BDA",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "ML",
+    "P"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "CC",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "PE",
+    "E"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6O",
+    "ML",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "BDA",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "SEM",
+    "A"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "CC",
+    "T"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "PE",
+    "E"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6O",
+    "RMI",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "RMI",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "ML",
+    "L"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6O",
+    "PE",
+    "E"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6O",
+    "BDA",
+    "P"
+   ],
+   "section": "6O",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "CC",
+    "T"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "BDA",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "ML",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "RMI",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "BDA",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "ML",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "SEM",
+    "A"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "PE",
+    "E"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6P",
+    "RMI",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "CC",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "ML",
+    "P"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "WED",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "BDA",
+    "P"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "PE",
+    "E"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6P",
+    "RMI",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "ML",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "CC",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6P",
+    "PE",
+    "E"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6P",
+    "BDA",
+    "L"
+   ],
+   "section": "6P",
+   "cluster": "A",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "CC",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "BDA",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "RMI",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "ML",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "ML",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "BDA",
+    "P"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "SEM",
+    "A"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "PE",
+    "E"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6Q",
+    "BDA",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "ML",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "CC",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "RMI",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "BDA",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "PE",
+    "E"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6Q",
+    "CC",
+    "T"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "ML",
+    "P"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6Q",
+    "PE",
+    "E"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6Q",
+    "RMI",
+    "L"
+   ],
+   "section": "6Q",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "ML",
+    "P"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "RMI",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "CC",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "SEM",
+    "A"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "CC",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "ML",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "BDA",
+    "P"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "TUE",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "PE",
+    "E"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6R",
+    "BDA",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "RMI",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "ML",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "RMI",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "ML",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "PE",
+    "E"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6R",
+    "BDA",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "CC",
+    "T"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6R",
+    "PE",
+    "E"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6R",
+    "BDA",
+    "L"
+   ],
+   "section": "6R",
+   "cluster": "C",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "ML",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "RMI",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "BDA",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "CC",
+    "T"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "RMI",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "ML",
+    "P"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "SEM",
+    "A"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "PE",
+    "E"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6S",
+    "CC",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "RMI",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "BDA",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "BDA",
+    "P"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "PE",
+    "E"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6S",
+    "ML",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "CC",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "ML",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6S",
+    "PE",
+    "E"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6S",
+    "BDA",
+    "L"
+   ],
+   "section": "6S",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "RMI",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "ML",
+    "P"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "BDA",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "CC",
+    "T"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "RMI",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "BDA",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "PE",
+    "E"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6T",
+    "BDA",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "ML",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "CC",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "CC",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "ML",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "PE",
+    "E"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6T",
+    "SEM",
+    "A"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "RMI",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "ML",
+    "L"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6T",
+    "PE",
+    "E"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6T",
+    "BDA",
+    "P"
+   ],
+   "section": "6T",
+   "cluster": "E",
+   "day": "FRI",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "SEM",
+    "A"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "RMI",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "BDA",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "ML",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "RMI",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "CC",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "ML",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "BDA",
+    "P"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "TUE",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "PE",
+    "E"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6U",
+    "ML",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "BDA",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "RMI",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "ML",
+    "P"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "PE",
+    "E"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6U",
+    "CC",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "THU",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "CC",
+    "T"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6U",
+    "PE",
+    "E"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6U",
+    "BDA",
+    "L"
+   ],
+   "section": "6U",
+   "cluster": "D",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "RMI",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "ML",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "CC",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "BDA",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "MON",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "BDA",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "ML",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "SEM",
+    "A"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "SEMINAR",
+   "short": "SEM",
+   "name": "Seminar / Workshop / Proctor Meet",
+   "type": "A",
+   "label": "Seminar / Workshop / Proctor Meet",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "RMI",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "TUE",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "PE",
+    "E"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6V",
+    "ML",
+    "P"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    5,
+    6
+   ],
+   "start": "12:10",
+   "end": "14:00",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "P",
+   "label": "ML LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "RMI",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "WED",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6AERMI",
+   "short": "RMI",
+   "name": "Research Methodology and IPR",
+   "type": "L",
+   "label": "RMI",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "BDA",
+    "P"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    4,
+    5
+   ],
+   "start": "11:15",
+   "end": "13:05",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "P",
+   "label": "BDA LAB",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "PE",
+    "E"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6V",
+    "CC",
+    "T"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "THU",
+   "periods": [
+    7,
+    8
+   ],
+   "start": "14:55",
+   "end": "16:45",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "T",
+   "label": "CC-T",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "BDA",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    4
+   ],
+   "start": "11:15",
+   "end": "12:10",
+   "code": "23CS6PCBDA",
+   "short": "BDA",
+   "name": "Big Data Analytics",
+   "type": "L",
+   "label": "BDA",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "ML",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    5
+   ],
+   "start": "12:10",
+   "end": "13:05",
+   "code": "23CS6PCMAL",
+   "short": "ML",
+   "name": "Machine Learning",
+   "type": "L",
+   "label": "ML",
+   "fixed": false,
+   "locked": false
+  },
+  {
+   "key": [
+    "6V",
+    "PE",
+    "E"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    6
+   ],
+   "start": "13:05",
+   "end": "14:00",
+   "code": "23CS6PEXXX",
+   "short": "PE",
+   "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+   "type": "E",
+   "label": "PE (ACN / BLC / CVI)",
+   "fixed": true
+  },
+  {
+   "key": [
+    "6V",
+    "CC",
+    "L"
+   ],
+   "section": "6V",
+   "cluster": "B",
+   "day": "FRI",
+   "periods": [
+    7
+   ],
+   "start": "14:55",
+   "end": "15:50",
+   "code": "23CS6PCCCT",
+   "short": "CC",
+   "name": "Cloud Computing",
+   "type": "L",
+   "label": "CC",
+   "fixed": false,
+   "locked": false
+  }
+ ]
+}
