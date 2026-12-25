@@ -1,16 +1,16 @@
 {
  "meta": {
   "semester": "6",
-  "generated": "2026-12-25 17:43",
+  "generated": "2026-12-25 19:32",
   "solver": {
    "status": "OPTIMAL",
    "objective": 480.0,
    "best_bound": 480.0,
-   "seconds": 4.0,
+   "seconds": 2.1,
    "variables": 2760,
    "rooms": {
     "status": "OPTIMAL",
-    "seconds": 1.5
+    "seconds": 2.1
    }
   },
   "stats": {
