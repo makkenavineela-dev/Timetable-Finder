@@ -365,10 +365,10 @@
     var f;
     var depts = departmentItems();
     var deptNames = departments().map(function (d) { return item(deptName(d), d); });
-    var programs = UI.uniq(['UG', 'PG'].concat(M().sections.map(function (s) { return s.program; }))).map(function (p) { return item(p, PROGRAM_NAMES[p] || p); });
-    var years = UI.uniq(M().sections.map(function (s) { return s.year; })).sort().map(function (y) { return item(y, 'Academic year ' + y); });
-    var names = UI.uniq(M().sections.map(function (s) { return s.name; })).map(function (n) {
-      var s = M().sections.find(function (x) { return x.name === n; });
+    var programs = UI.uniq(['UG', 'PG'].concat((M().allSections || M().sections).map(function (s) { return s.program; }))).map(function (p) { return item(p, PROGRAM_NAMES[p] || p); });
+    var years = UI.uniq((M().allSections || M().sections).map(function (s) { return s.year; })).sort().map(function (y) { return item(y, 'Academic year ' + y); });
+    var names = UI.uniq((M().allSections || M().sections).map(function (s) { return s.name; })).map(function (n) {
+      var s = (M().allSections || M().sections).find(function (x) { return x.name === n; });
       return item(n, s.department + ' · semester ' + s.semester + (s.cluster ? ' · cluster ' + s.cluster : ''));
     });
     f = form('Add or change a section',

@@ -1,7 +1,7 @@
 {
   "_readme": "Teachers of the CSE department by cluster (from the faculty group list; tools/import_faculty.py). Shared by every semester's timetable. id = the short initials printed in timetables; subjects = short names a teacher may take (empty = any).",
   "faculty": [
-    {"id": "KS", "name": "Dr. Kavitha Sooda", "cluster": "A", "subjects": []},
+    {"id": "KS", "name": "Dr. Kavitha Sooda", "cluster": "A", "subjects": ["NONE"]},
     {"id": "UV", "name": "Dr. Umadevi V", "cluster": "A", "subjects": []},
     {"id": "NV", "name": "Dr. Nandhini Vineeth", "cluster": "A", "subjects": []},
     {"id": "MVS", "name": "Dr. M V Sudhamani", "cluster": "A", "subjects": []},

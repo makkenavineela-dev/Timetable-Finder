@@ -108,3 +108,12 @@ export function idList(value, name, max = 10) {
   if (!Array.isArray(list) || list.length > max) throw bad(`${name}: a list of at most ${max}`);
   return [...new Set(list.map((v) => id(v, name)))];
 }
+
+// Academic year and term that the screens show, from ?year=2026-27&term=EVEN. Both missing = every class.
+export function scope(query) {
+  const year = one(query.year), term = one(query.term);
+  if (empty(year) && empty(term)) return { year: null, term: null };
+  if (typeof year !== 'string' || !/^\d{4}-\d{2}$/.test(year)) throw bad('Invalid year. Use an academic year such as 2026-27');
+  if (term !== 'EVEN' && term !== 'ODD') throw bad('Invalid term. Use EVEN or ODD');
+  return { year, term };
+}

@@ -275,3 +275,7 @@ details.log pre { margin: 10px 0 0; font-size: 12px; white-space: pre-wrap; max-
 .wk td.cell small.room { font-weight: 600; opacity: .9; }
 details.addsem summary { cursor: pointer; color: var(--accent); font-size: 14px; }
 details.addsem[open] { display: flex; gap: 8px; align-items: center; }
+
+/* academic year + term picker in the header */
+.termbox { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted, #666); white-space: nowrap; }
+.termbox select { font: inherit; padding: 4px 8px; border-radius: 8px; }

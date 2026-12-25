@@ -683,13 +683,50 @@
   function reloadMeta() {
     return Promise.resolve(api.meta()).then(function (meta) {
       M = meta;
+      M.allSections = M.sections;
       workDays = M.days.filter(function (d) { return d.working; });
       grids = M.grids || [];
       // every screen needs periods, rooms, sections and faculty, so an empty database stops here with a clear message
       if (!workDays.length || !grids.length || !periodsOf(defaultGrid()).length || !M.rooms.length || !M.sections.length || !M.faculty.length) {
         throw new Error('The database is connected but holds no timetable yet. Load it once: in the backend folder run "npm run load-data", then reload this page.');
       }
+      setupTerm();
     });
+  }
+
+  // Academic year + term shown (for example 2026-27 even: semesters 2, 4, 6, 8). The odd and even terms run at
+  // different times of the year, so only one term's classes are shown and counted for clashes and free rooms.
+  var TERM_KEY = 'tt-term';
+  function termKey(s) { return s.year + '|' + s.term; }
+  function setupTerm() {
+    var box = $('#termbox'), sel = $('#term');
+    var terms = {};
+    M.allSections.forEach(function (s) {
+      if (!s.year || !s.term) return;
+      var k = termKey(s);
+      (terms[k] = terms[k] || { year: s.year, term: s.term, sems: [] });
+      if (terms[k].sems.indexOf(s.semester) < 0) terms[k].sems.push(s.semester);
+    });
+    var keys = Object.keys(terms).sort().reverse();
+    if (!keys.length || !api.setScope) { box.hidden = true; return; }
+    // the saved choice, else the term running now (August to December odd, January to July even), else the latest
+    var now = new Date(), running = now.getMonth() >= 7 ? now.getFullYear() + '-' + String((now.getFullYear() + 1) % 100).padStart(2, '0') + '|ODD'
+      : (now.getFullYear() - 1) + '-' + String(now.getFullYear() % 100).padStart(2, '0') + '|EVEN';
+    var saved = localStorage.getItem(TERM_KEY);
+    var cur = keys.indexOf(saved) >= 0 ? saved : keys.indexOf(running) >= 0 ? running : keys[0];
+    sel.replaceChildren.apply(sel, keys.map(function (k) {
+      var t = terms[k];
+      t.sems.sort(function (a, b) { return a - b; });
+      return h('option', { value: k, selected: k === cur }, t.year + ' · ' + (t.term === 'EVEN' ? 'Even' : 'Odd') + ' sem (' + t.sems.join(', ') + ')');
+    }));
+    sel.onchange = function () { localStorage.setItem(TERM_KEY, sel.value); applyTerm(sel.value); render(); };
+    box.hidden = false;
+    applyTerm(cur);
+  }
+  function applyTerm(k) {
+    var parts = k.split('|');
+    api.setScope(parts[0], parts[1]);
+    M.sections = M.allSections.filter(function (s) { return termKey(s) === k; });
   }
 
   // What edit.js (the Add data tab) uses from this file

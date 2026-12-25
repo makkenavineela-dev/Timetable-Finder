@@ -23,7 +23,11 @@
       });
     });
   }
+  // The academic year and term the screens show ({year: '2026-27', term: 'EVEN'}); every timetable question
+  // asks only about the classes of that term. Empty = every class.
+  var SCOPE = { year: null, term: null };
   function get(path, params) {
+    if (!/^\/api\/(edit|generator)\//.test(path)) params = Object.assign({ year: SCOPE.year, term: SCOPE.term }, params);
     var qs = new URLSearchParams(Object.entries(params || {}).filter(function (e) { return e[1] != null && e[1] !== ''; }));
     return request(path + (qs.toString() ? '?' + qs : ''));
   }
@@ -36,6 +40,7 @@
   var Remote = {
     mode: 'api',
     label: API,
+    setScope: function (year, term) { SCOPE = { year: year || null, term: term || null }; },
     meta: function () {
       return Promise.all([get('/api/meta/rooms'), get('/api/meta/sections'), get('/api/meta/faculty'), get('/api/meta/periods')])
         .then(function (r) {
@@ -64,7 +69,7 @@
             grids: Array.from(grids.values()).sort(function (a, b) { return a.id < b.id ? -1 : 1; }),
             slots: periods.map(function (x) { return { id: x.slot, grid: x.grid, day: x.day, period: x.period, start: x.start, end: x.end }; }),
             sections: sections.map(function (x) {
-              return { id: x.id, name: x.section, department: x.department, program: x.program, year: x.year, semester: x.semester, semesterId: x.semesterId, cluster: x.cluster, grid: x.grid };
+              return { id: x.id, name: x.section, department: x.department, program: x.program, year: x.year, semester: x.semester, term: x.term, semesterId: x.semesterId, cluster: x.cluster, grid: x.grid };
             }),
             faculty: faculty
           };

@@ -323,25 +323,35 @@
     var all = F.courses.filter(function (c) { return c.short; }).map(function (c) { return String(c.short).toUpperCase(); });
     var nameOf = {};
     F.courses.forEach(function (c) { if (c.short) nameOf[String(c.short).toUpperCase()] = c.name || ''; });
-    // Checkboxes of the subjects; none ticked = any subject. Calls done(list) on every change.
+    // Checkboxes of the subjects: Any (nothing ticked), None (the teacher takes no class this semester: "NONE"),
+    // or some subjects. Calls done(list) on every change.
     function subjectChecks(chosen, extra, done) {
-      var list = all.concat(extra.filter(function (s) { return all.indexOf(s) < 0; }));
+      var none = chosen.indexOf('NONE') >= 0;
+      var list = all.concat(extra.filter(function (s) { return s !== 'NONE' && all.indexOf(s) < 0; }));
       var anyBox = h('input', { type: 'checkbox', checked: !chosen.length });
+      var noneBox = h('input', { type: 'checkbox', checked: none });
       var boxes = list.map(function (s) {
-        var el = h('input', { type: 'checkbox', checked: chosen.indexOf(s) >= 0, value: s });
-        el.addEventListener('change', function () { anyBox.checked = !boxes.some(function (x) { return x.checked; }); send(); });
+        var el = h('input', { type: 'checkbox', checked: !none && chosen.indexOf(s) >= 0, value: s });
+        el.addEventListener('change', function () { if (el.checked) noneBox.checked = false; settle(); });
         return el;
       });
-      function send() { done(boxes.filter(function (x) { return x.checked; }).map(function (x) { return x.value; })); }
-      anyBox.addEventListener('change', function () { if (anyBox.checked) boxes.forEach(function (x) { x.checked = false; }); else anyBox.checked = !boxes.some(function (x) { return x.checked; }); send(); });
-      return h('div', { class: 'checks' }, h('label', { class: 'check' }, anyBox, ' Any'),
+      function ticked() { return boxes.filter(function (x) { return x.checked; }).map(function (x) { return x.value; }); }
+      function settle() { anyBox.checked = !noneBox.checked && !ticked().length; done(noneBox.checked ? ['NONE'] : ticked()); }
+      anyBox.addEventListener('change', function () {
+        if (anyBox.checked) { noneBox.checked = false; boxes.forEach(function (x) { x.checked = false; }); }
+        settle();
+      });
+      noneBox.addEventListener('change', function () { if (noneBox.checked) boxes.forEach(function (x) { x.checked = false; }); settle(); });
+      return h('div', { class: 'checks' }, h('label', { class: 'check', title: 'May take any subject' }, anyBox, ' Any'),
+        h('label', { class: 'check', title: 'Takes no class this semester' }, noneBox, ' None'),
         boxes.map(function (el) { return h('label', { class: 'check', title: nameOf[el.value] || el.value }, el, ' ', el.value); }));
     }
+    function subjectText(v) { return !v.length ? 'Any subject' : v.indexOf('NONE') >= 0 ? 'None (no classes)' : v.join(', '); }
     function subjectCell(x) {
       var mine = splitList(x.subjects);
-      var label = h('span', {}, mine.length ? mine.join(', ') : 'Any subject');
+      var label = h('span', {}, subjectText(mine));
       return h('details', { class: 'subj' }, h('summary', {}, label),
-        subjectChecks(mine, mine, function (v) { x.subjects = v.join(', '); label.textContent = v.length ? v.join(', ') : 'Any subject'; markDirty(); }));
+        subjectChecks(mine, mine, function (v) { x.subjects = v.join(', '); label.textContent = subjectText(v); markDirty(); }));
     }
     var bulk = [];
     var secs = sectionIds().sort().map(function (s) { return [s, s]; });
@@ -350,7 +360,7 @@
     return h('div', {},
       h('p', { class: 'editnote' }, 'Teachers by cluster, from the faculty group list. A section\'s theory classes are taught by its own cluster\'s teachers; ' +
         'labs may take teachers from any cluster (both can be changed on the Rules page). Subjects: tick the subjects a teacher may take ' +
-        '(from the Subjects and labs page), or leave Any for any subject.'),
+        '(from the Subjects and labs page), leave Any for any subject, or tick None for a teacher who takes no class this semester.'),
       h('div', { class: 'filters' }, UI.field('Cluster', UI.select('g-fac', [['ALL', 'All clusters (' + F.faculty.length + ')']].concat(clusterNames.map(function (c) {
         return [c, 'Cluster ' + c + ' (' + (counts[c] || 0) + ')'];
       })), facPick, function (v) { facPick = v; redraw(); }))),
@@ -366,6 +376,8 @@
             shown.forEach(function (p) {
               var mine = splitList(p[0].subjects);
               if (!mine.length) return;   // "any" already covers them
+              if (bulk.indexOf('NONE') >= 0) { p[0].subjects = 'NONE'; return; }
+              mine = mine.filter(function (s) { return s !== 'NONE'; });   // adding subjects to "none" gives just those
               bulk.forEach(function (s) { if (mine.indexOf(s) < 0) mine.push(s); });
               p[0].subjects = mine.join(', ');
             });

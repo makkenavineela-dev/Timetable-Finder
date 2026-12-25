@@ -181,6 +181,7 @@ RETURN sec.name AS section, d.working AS working, t1.id AS first, t2.id AS secon
 // @params: {"section": "CSE-UG-2026-27-S5-5E4", "slots": ["MON-P1"], "rooms": ["PJ-406"], "faculty": ["CSE-CAV"]}
 // Classes already in those periods that use the same section, a chosen room or a chosen faculty member.
 // Rooms and faculty also clash with classes in overlapping periods of the other schedule.
+// Only classes of the same academic year and term count (odd and even terms run at different times).
 UNWIND $slots AS s
 MATCH (t:TimeSlot {id: s})
 CALL (t) {
@@ -189,6 +190,12 @@ CALL (t) {
   MATCH (t)-[:OVERLAPS]-(:TimeSlot)<-[:AT_TIME]-(cl:Class) RETURN cl, false AS ownGrid
 }
 WITH DISTINCT t, cl
+WHERE EXISTS {
+  MATCH (cl)-[:FOR_SECTION]->(:Section)<-[:HAS_SECTION]-(s2:Semester)<-[:HAS_SEMESTER]-(y2:AcademicYear)
+  // a second MATCH: one pattern may not use the same relationship twice (the section can be the same)
+  MATCH (:Section {id: $section})<-[:HAS_SECTION]-(s1:Semester)<-[:HAS_SEMESTER]-(y1:AcademicYear)
+  WHERE s1.term = s2.term AND y1.year = y2.year
+}
 OPTIONAL MATCH (cl)-[:FOR_SECTION]->(sec:Section)
 WITH t, cl, sec,
      COLLECT { MATCH (cl)-[:IN_ROOM]->(r:Room) WHERE r.id IN $rooms RETURN r.number } AS rooms,

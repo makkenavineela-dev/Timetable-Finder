@@ -259,6 +259,7 @@ export function cleanConfig(b) {
   const courses = list(b.courses ?? [], 'Courses', 30).map((c, i) => {
     const o = isObj(c) ? c : {};
     const short = upper(o.short, `Course ${i + 1} short name`, /^[A-Z0-9-]{1,10}$/, '1 to 10 letters, for example ML');
+    if (short === 'NONE') P.push(`Course ${i + 1} short name: NONE is kept for teachers who take no class; use another name`);
     const course = {
       code: upper(o.code, `Course ${short || i + 1} code`, /^[A-Z0-9]{3,15}$/, '3 to 15 letters and digits, for example 23CS6PCMAL'),
       short,
@@ -392,7 +393,9 @@ export function cleanConfig(b) {
     const cl = upper(o.cluster, `Teacher ${id || i + 1} cluster`, /^[A-Z0-9]{1,4}$/, 'a cluster such as A');
     const subjects = list(o.subjects ?? [], `Teacher ${id} subjects`, 20).map((s) =>
       upper(s, `Teacher ${id} subject "${s}"`, /^[A-Z0-9-]{1,10}$/, 'a course short name'));
-    return { id, name: txt(o.name, `Teacher ${id || i + 1} name`, 80), cluster: cl, subjects: subjects.filter(Boolean) };
+    // "NONE" = takes no class this semester; it stands alone
+    const subj = subjects.filter(Boolean);
+    return { id, name: txt(o.name, `Teacher ${id || i + 1} name`, 80), cluster: cl, subjects: subj.includes('NONE') ? ['NONE'] : subj };
   });
   const TT = isObj(b.teachers) ? b.teachers : {};
   const teachers = {

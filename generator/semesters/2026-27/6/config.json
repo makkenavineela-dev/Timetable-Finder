@@ -13,7 +13,7 @@
     "E": ["A", "J", "K", "T"]
   },
   "_generate_clusters": "Clusters to generate in one run (empty = all). Teachers are checked for clashes across every section of the run.",
-  "generate_clusters": ["C"],
+  "generate_clusters": ["A", "C"],
   "_days": "working=false removes a day. penalty = cost for every period used on that day (Saturday is allowed, but only used when it helps).",
   "days": [
     {"id": "MON", "name": "Monday", "working": true, "penalty": 3},

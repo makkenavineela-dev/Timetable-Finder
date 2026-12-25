@@ -57,7 +57,7 @@
     {"id": "OTHER-LAB-SH", "number": "LAB-SH", "type": "LAB", "building": "OTHER", "floor": 0, "use": true},
     {"id": "OTHER-LAB1-2", "number": "LAB1-2", "type": "LAB", "building": "OTHER", "floor": 0, "use": true},
     {"id": "PJ-4F-LAB1", "number": "4F LAB 1", "type": "LAB", "building": "PJ", "floor": 4, "use": true},
-    {"id": "PJ-4F-LAB1-2", "number": "4F LAB 1-2", "type": "LAB", "building": "PJ", "floor": 4, "use": false},
+    {"id": "PJ-4F-LAB1-2", "number": "4F LAB 1-2", "type": "LAB", "building": "PJ", "floor": 4, "use": true},
     {"id": "PJ-LAB401", "number": "LAB 401", "type": "LAB", "building": "PJ", "floor": 4, "use": true},
     {"id": "PJ-LAB402", "number": "LAB 402", "type": "LAB", "building": "PJ", "floor": 4, "use": true},
     {"id": "PJ-LAB501", "number": "LAB 501", "type": "LAB", "building": "PJ", "floor": 5, "use": true},

@@ -223,7 +223,8 @@ class Problem:
         else:
             ok_cluster = (lambda f: f["cluster"] in self.run_clusters) if self.on("lab_teachers_any_cluster") else (lambda f: f["cluster"] == own)
         subj = (lambda f: not f.get("subjects") or unit["short"] in f["subjects"]) if self.on("teacher_subjects") else (lambda f: True)
-        return [f["id"] for f in self.faculty if ok_cluster(f) and subj(f)]
+        # subjects "NONE": the teacher takes no class this semester, whatever the rules
+        return [f["id"] for f in self.faculty if "NONE" not in (f.get("subjects") or []) and ok_cluster(f) and subj(f)]
 
     def block(self, p, length):
         """Periods of a block that starts at p, or None if it would cross a break or the end of day."""
