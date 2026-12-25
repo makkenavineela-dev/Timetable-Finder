@@ -1,0 +1,5 @@
+# made on each run or publish (state of this computer)
+semesters/*/*/busy.json
+semesters/*/*/publish.cypher
+semesters/*/*/published.json
+*.tmp

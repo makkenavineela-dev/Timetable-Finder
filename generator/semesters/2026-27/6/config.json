@@ -1,0 +1,142 @@
+{
+  "_readme": "6th semester timetable generator settings. Edit this file, then run: python generator/generate.py  (add --repair to keep the last timetable and move as few classes as possible).",
+  "semester": "6",
+  "_academic_year": "Academic year of this timetable. Teachers and rooms used by other semesters of the same year and term (odd: 1, 3, 5, 7; even: 2, 4, 6, 8) that were published to the database are kept free.",
+  "academic_year": "2026-27",
+  "section_prefix": "6",
+  "_clusters": "Section letters of each cluster, taken from the 5th semester timetables (same letters move to 6th semester). Cluster B is from the rules workbook (5D, 5G, 5N, 5Q, 5V).",
+  "clusters": {
+    "A": ["E", "F", "O", "P"],
+    "B": ["D", "G", "N", "Q", "V"],
+    "C": ["C", "H", "M", "R"],
+    "D": ["B", "I", "L", "S", "U"],
+    "E": ["A", "J", "K", "T"]
+  },
+  "_generate_clusters": "Clusters to generate in one run (empty = all). Teachers are checked for clashes across every section of the run.",
+  "generate_clusters": ["C"],
+  "_days": "working=false removes a day. penalty = cost for every period used on that day (Saturday is allowed, but only used when it helps).",
+  "days": [
+    {"id": "MON", "name": "Monday", "working": true, "penalty": 3},
+    {"id": "TUE", "name": "Tuesday", "working": true, "penalty": 3},
+    {"id": "WED", "name": "Wednesday", "working": true, "penalty": 3},
+    {"id": "THU", "name": "Thursday", "working": true, "penalty": 3},
+    {"id": "FRI", "name": "Friday", "working": true, "penalty": 3},
+    {"id": "SAT", "name": "Saturday", "working": true, "penalty": 6}
+  ],
+  "_periods": "Bell schedule A (tea 10:45-11:15, lunch 14:00-14:55). A 2-period class never crosses a break: the program finds breaks where one period's end is not the next period's start. penalty = cost of using that period (5th semester classes run mostly 11:15-16:45).",
+  "periods": [
+    {"n": 1, "start": "08:00", "end": "08:55", "penalty": 10},
+    {"n": 2, "start": "08:55", "end": "09:50", "penalty": 10},
+    {"n": 3, "start": "09:50", "end": "10:45", "penalty": 10},
+    {"n": 4, "start": "11:15", "end": "12:10", "penalty": 0},
+    {"n": 5, "start": "12:10", "end": "13:05", "penalty": 0},
+    {"n": 6, "start": "13:05", "end": "14:00", "penalty": 0},
+    {"n": 7, "start": "15:00", "end": "15:55", "penalty": 0},
+    {"n": 8, "start": "15:55", "end": "16:50", "penalty": 6},
+    {"n": 9, "start": "16:50", "end": "17:45", "penalty": 6}
+  ],
+  "breaks": [
+    {"after": 3, "label": "TEA", "start": "10:45", "end": "11:15"},
+    {"after": 6, "label": "LUNCH", "start": "14:00", "end": "15:00"}
+  ],
+  "_ltp_rules": "How many weekly classes each credit gives: classes = credits x periods_per_credit / periods_per_class.",
+  "ltp_rules": {
+    "L": {"name": "Lecture", "periods_per_credit": 1, "periods_per_class": 1, "label": "{short}"},
+    "T": {"name": "Tutorial", "periods_per_credit": 2, "periods_per_class": 2, "label": "{short}-T"},
+    "P": {"name": "Practical", "periods_per_credit": 2, "periods_per_class": 2, "label": "{short} LAB"}
+  },
+  "_courses": "6th semester courses from the syllabus sheet. schedule=false keeps a course off the timetable (for example if Research Methodology is done only as MOOC/NPTEL).",
+  "courses": [
+    {"code": "23CS6PCCCT", "short": "CC", "name": "Cloud Computing", "L": 2, "T": 1, "P": 0, "schedule": true},
+    {"code": "23CS6PCBDA", "short": "BDA", "name": "Big Data Analytics", "L": 3, "T": 0, "P": 1, "schedule": true},
+    {"code": "23CS6PCMAL", "short": "ML", "name": "Machine Learning", "L": 3, "T": 0, "P": 1, "schedule": true},
+    {
+      "code": "23CS6AERMI",
+      "short": "RMI",
+      "name": "Research Methodology and IPR",
+      "L": 3,
+      "T": 0,
+      "P": 0,
+      "schedule": true
+    }
+  ],
+  "_activities": "Non-course periods every section gets, placed by the solver.",
+  "activities": [{"code": "SEMINAR", "short": "SEM", "label": "Seminar / Workshop / Proctor Meet", "classes": 1, "length": 1}],
+  "_fixed_common_slots": "MANUAL slots, the same for EVERY section (day, period). Nothing else is placed there. Default = the senior 6A timetable (Wed 11:15, Thu 13:05, Fri 13:05). Change them here and re-run.",
+  "fixed_common_slots": [
+    {
+      "code": "23CS6PEXXX",
+      "short": "PE",
+      "label": "PE (ACN / BLC / CVI)",
+      "name": "Professional Elective: Advanced Computer Networks / Blockchain Technology / Computer Vision and Image Processing",
+      "slots": [["WED", 5], ["THU", 5], ["TUE", 5]]
+    }
+  ],
+  "_locks": "Classes you place by hand. The solver never moves them. Example: {\"section\": \"6A\", \"course\": \"ML\", \"type\": \"P\", \"day\": \"WED\", \"period\": 7}  (period = first period of the class; type L, T, P, or A for an activity with course = its short name).",
+  "locks": [],
+  "_blocked": "Periods no class may use, for all sections or a list of sections. Example: {\"sections\": [\"6A\", \"6B\"], \"day\": \"SAT\", \"periods\": [7, 8, 9]}",
+  "blocked": [],
+  "_limits": "Hard limits. Without teacher and room data these keep the timetable possible to staff later: at most this many sections have the same course class in the same period, and at most this many sections are in a lab at once.",
+  "limits": {
+    "max_sections_same_class_per_period": {"L": 4, "T": 4, "P": 4},
+    "max_sections_in_labs_per_period": 6,
+    "max_same_class_per_day": 1,
+    "max_periods_per_day": 6,
+    "time_limit_seconds": 120,
+    "workers": 10
+  },
+  "_weights": "Soft rules: how bad each thing is (higher = avoid more).",
+  "weights": {
+    "gap_period": 8,
+    "single_class_day": 6,
+    "day_load_above": 4,
+    "day_load_target": 5,
+    "same_course_twice_a_day": 2,
+    "changed_class_in_repair": 30,
+    "teacher_day_load_above": 3,
+    "teacher_load_spread": 2,
+    "lab_teacher_other_cluster": 5,
+    "teacher_different_subjects": 1,
+    "room_changes": 3,
+    "lab_changes": 1
+  },
+  "_teachers": "Teacher settings. assign=false builds the week without teachers. lab_teachers = teachers in every lab session. max_periods_week / max_periods_day / max_courses are used when those rules are on. day_load_target: periods a day above which a teacher's day costs points (soft rule teacher_day_load_above).",
+  "teachers": {
+    "assign": true,
+    "lab_teachers": 4,
+    "max_periods_week": 16,
+    "max_periods_day": 5,
+    "max_courses": 3,
+    "day_load_target": 4
+  },
+  "_teacher_locks": "Teachers given by hand: {\"section\": \"6A\", \"course\": \"ML\", \"kind\": \"theory\" or \"lab\", \"teacher\": \"SSD\"}",
+  "teacher_locks": [],
+  "_rules_on": "Switch any rule on (true) or off (false). Section and teacher clashes, L-T-P counts, PE slots, locks and breaks are always kept.",
+  "rules_on": {
+    "section_max_periods_day": true,
+    "same_class_per_day": true,
+    "same_class_cap": true,
+    "labs_at_once": true,
+    "teacher_own_cluster": true,
+    "lab_teachers_any_cluster": true,
+    "theory_teacher_in_lab": true,
+    "teacher_max_week": true,
+    "teacher_max_day": true,
+    "teacher_max_courses": true,
+    "teacher_subjects": true,
+    "gap_period": true,
+    "single_class_day": true,
+    "day_load_above": true,
+    "same_course_twice_a_day": true,
+    "day_period_penalties": true,
+    "teacher_day_load_above": true,
+    "teacher_load_spread": true,
+    "lab_teacher_other_cluster": true,
+    "teacher_different_subjects": true,
+    "room_capacity": true,
+    "same_room": true,
+    "same_lab": true
+  },
+  "_room_settings": "assign: give every lecture and tutorial a classroom and every lab a lab, from generator/rooms.json (the rooms ticked Use).",
+  "room_settings": {"assign": true}
+}

@@ -590,8 +590,14 @@
   /* ------------------------------------------------------------------ router */
   var VIEWS = { floors: viewFloors, free: viewFree, sections: viewSections, faculty: viewFaculty, rooms: viewRooms };
   // tabs from other files (edit.js adds "Add data"); those load before this one
-  (window.TT_EXTRA_VIEWS || []).forEach(function (v) { TABS.push([v.key, v.label]); VIEWS[v.key] = v.view; });
+  // standalone tabs (Generate timetable) work without the database, so they still open when it cannot be reached
+  var STANDALONE = {};
+  (window.TT_EXTRA_VIEWS || []).forEach(function (v) {
+    TABS.push([v.key, v.label]); VIEWS[v.key] = v.view;
+    if (v.standalone) STANDALONE[v.key] = true;
+  });
   var renderId = 0;
+  var metaError = null;         // set when the database could not be read at start
 
   function renderTabs(active) {
     var nav = $('#tabs');
@@ -607,6 +613,13 @@
     var focusId = document.activeElement && document.activeElement.id;
     renderTabs(tab);
     var view = $('#view');
+    if (metaError && !STANDALONE[tab]) {
+      var others = TABS.filter(function (t) { return STANDALONE[t[0]]; });
+      view.replaceChildren(errorBox(metaError, function () { location.reload(); }),
+        others.length ? h('p', { class: 'muted' }, 'These tabs work without the database: ',
+          others.map(function (t, i) { return [i ? ', ' : '', h('a', { href: '#/' + t[0] }, t[1])]; })) : null);
+      return;
+    }
     Promise.resolve().then(function () { return VIEWS[tab](route.params); }).then(function (el) {
       if (id !== renderId) return;
       view.replaceChildren(el);
@@ -711,7 +724,9 @@
       window.addEventListener('hashchange', render);
       render();
     }).catch(function (err) {
-      $('#view').replaceChildren(errorBox(err, function () { location.reload(); }));
+      metaError = err;
+      window.addEventListener('hashchange', render);
+      render();
     });
   }
   boot();

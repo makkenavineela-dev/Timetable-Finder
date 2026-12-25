@@ -19,6 +19,13 @@ It starts the database, then the backend, then opens **http://localhost:3100**. 
 
 You need **Node.js 20 or newer** (`node --version`) and **Java 21**, which comes with Neo4j Desktop.
 
+## Generate a new semester timetable
+
+The **Generate timetable** tab takes the sections and clusters, subjects with L-T-P, labs, fixed PE periods,
+classes locked by hand, the bell schedule and the rules, and builds a clash-free week for every section with the
+CP-SAT solver (subjects and times only). **Generate new timetable** builds the best week; **Repair last timetable**
+keeps the last one and moves only what must move. See [generator/README.md](generator/README.md).
+
 ## Add or change data on the page
 
 The **Add data** tab has forms for:

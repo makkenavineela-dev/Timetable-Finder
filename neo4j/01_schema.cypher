@@ -1,4 +1,4 @@
-// =====================================================================
+﻿// =====================================================================
 // BMSCE college timetable graph - schema for Neo4j 5.x
 // Every statement is safe to re-run.
 //   Part A: unique keys and indexes
@@ -187,25 +187,29 @@ MERGE (day:Day {id: d[0]})
 
 // ---------- Bell schedules (time grids) ----------
 //   A  tea 10:45-11:15, lunch 14:00-14:55, nine periods (the 5th semester sections)
-//   B  tea 09:50-10:20, lunch 13:05-14:00, eight periods (the 3rd semester sections)
+//   B  tea 09:50-10:20, lunch 13:05-14:00, nine periods (the 3rd semester sections)
+//   C  tea 09:50-10:20, lunch 14:00-14:55, nine periods (5C1, 5C2 and 5C3)
 // default = the schedule the room screens show first.
 
 UNWIND [
   {id:'A', name:'Schedule A (tea 10:45-11:15, lunch 14:00-14:55)', default:true},
-  {id:'B', name:'Schedule B (tea 09:50-10:20, lunch 13:05-14:00)', default:false}
+  {id:'B', name:'Schedule B (tea 09:50-10:20, lunch 13:05-14:00)', default:false},
+  {id:'C', name:'Schedule C (tea 09:50-10:20, lunch 14:00-14:55)', default:false}
 ] AS g
 MERGE (tg:TimeGrid {id: g.id})
   SET tg.name = g.name, tg.default = g.default;
 
 
 // ---------- Periods: one TimeSlot per grid, day and period ----------
-// Grid A keeps the ids MON-P1 ... SAT-P9, other grids add their letter: B-MON-P1 ... B-SAT-P8.
+// Grid A keeps the ids MON-P1 ... SAT-P9, other grids add their letter: B-MON-P1 ... B-SAT-P9.
 
 UNWIND [
   {grid:'A', periods:[[1,'08:00','08:55'], [2,'08:55','09:50'], [3,'09:50','10:45'], [4,'11:15','12:10'], [5,'12:10','13:05'],
                       [6,'13:05','14:00'], [7,'14:55','15:50'], [8,'15:50','16:45'], [9,'16:45','17:40']]},
   {grid:'B', periods:[[1,'08:00','08:55'], [2,'08:55','09:50'], [3,'10:20','11:15'], [4,'11:15','12:10'], [5,'12:10','13:05'],
-                      [6,'14:00','14:55'], [7,'14:55','15:50'], [8,'15:50','16:45']]}
+                      [6,'14:00','14:55'], [7,'14:55','15:50'], [8,'15:50','16:45'], [9,'16:45','17:40']]},
+  {grid:'C', periods:[[1,'08:00','08:55'], [2,'08:55','09:50'], [3,'10:20','11:15'], [4,'11:15','12:10'], [5,'12:10','13:05'],
+                      [6,'13:05','14:00'], [7,'14:55','15:50'], [8,'15:50','16:45'], [9,'16:45','17:40']]}
 ] AS gr
 MATCH (tg:TimeGrid {id: gr.grid}), (day:Day)
 UNWIND gr.periods AS p

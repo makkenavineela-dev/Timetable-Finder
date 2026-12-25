@@ -5,6 +5,7 @@ generate.py first. The PDF is printed with Microsoft Edge or Google Chrome (head
 
     python generator/make_report.py
 """
+import argparse
 import html
 import json
 import subprocess
@@ -60,10 +61,10 @@ def build_html(cfg, data):
     meta, classes = data["meta"], data["classes"]
     lim, w = cfg["limits"], cfg["weights"]
     sections = meta["sections"]
-    pe = cfg["fixed_common_slots"][0]
-    pe_slots = ", ".join(f"{d} P{p}" for d, p in pe["slots"])
+    pe = (cfg.get("fixed_common_slots") or [{"code": "-", "short": "PE", "label": "PE", "name": "No fixed slot set", "slots": []}])[0]
+    pe_slots = ", ".join(f"{d} P{p}" for d, p in pe["slots"]) or "none set"
     pinfo = {p["n"]: p for p in cfg["periods"]}
-    pe_times = ", ".join(f"{d} {pinfo[p]['start']}-{pinfo[p]['end']}" for d, p in pe["slots"])
+    pe_times = ", ".join(f"{d} {pinfo[p]['start']}-{pinfo[p]['end']}" for d, p in pe["slots"]) or "none set"
 
     # weekly load per section
     load_rows, total = [], 0
@@ -78,8 +79,10 @@ def build_html(cfg, data):
                 periods += n * rule["periods_per_class"]
         total += periods
         load_rows.append([f"<b>{c['short']}</b>", e(c["name"]), c["code"], f"<span class='nw'>{c['L']}-{c['T']}-{c['P']}</span>", "<br>".join(parts), periods])
-    load_rows.append([f"<b>{pe['short']}</b>", e(pe["name"]), pe["code"], "<span class='nw'>3-0-0</span>", f"3 &times; lecture, fixed: {pe_times}", len(pe["slots"])])
-    total += len(pe["slots"])
+    for fx in cfg.get("fixed_common_slots", []):
+        times = ", ".join(f"{d} {pinfo[p]['start']}-{pinfo[p]['end']}" for d, p in fx["slots"])
+        load_rows.append([f"<b>{e(fx['short'])}</b>", e(fx["name"]), fx["code"], "-", f"{len(fx['slots'])} &times; fixed period: {times}", len(fx["slots"])])
+        total += len(fx["slots"])
     for a in cfg.get("activities", []):
         load_rows.append([f"<b>{a['short']}</b>", e(a["label"]), "-", "-", f"{a['classes']} &times; activity", a["classes"] * a.get("length", 1)])
         total += a["classes"] * a.get("length", 1)
@@ -119,12 +122,12 @@ def build_html(cfg, data):
         ["Early periods (8:00 - 10:45)", "12 / 10 / 6", "per period used (P1 / P2 / P3)"],
         ["Last period (16:45 - 17:40)", 12, "per period used"],
         ["15:50 - 16:45", 1, "per period used"],
-        ["Saturday", next(d["penalty"] for d in cfg["days"] if d["id"] == "SAT"), "per period used"],
+        ["Saturday", next((d["penalty"] for d in cfg["days"] if d["id"] == "SAT"), 0), "per period used"],
         ["Moving a class away from the last timetable (repair mode only)", w["changed_class_in_repair"], "per class moved"],
     ]
 
     first = sections[0]["id"]
-    second = next(s["id"] for s in sections if s["cluster"] != sections[0]["cluster"])
+    second = next((s["id"] for s in sections if s["cluster"] != sections[0]["cluster"]), sections[-1]["id"])
 
     return f"""<!doctype html><html><head><meta charset="utf-8"><title>Timetable Generator - Rules and Algorithm</title>
 <style>
@@ -326,21 +329,27 @@ When that data is available, the same model takes real "no teacher clash" and "n
 
 
 def main():
-    cfg = json.loads((HERE / "config.json").read_text(encoding="utf-8"))
-    out = HERE / "output" / "timetable.json"
+    ap = argparse.ArgumentParser(description="Build the rules-and-algorithm PDF from the last timetable.")
+    ap.add_argument("--config", default=str(HERE / "semesters" / "2026-27" / "6" / "config.json"))
+    ap.add_argument("--out", default=str(HERE / "semesters" / "2026-27" / "6" / "output"), help="folder that holds timetable.json")
+    ap.add_argument("--pdf", default=str(PDF))
+    args = ap.parse_args()
+    pdf = Path(args.pdf)
+    cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
+    out = Path(args.out) / "timetable.json"
     if not out.exists():
         sys.exit("Run generate.py first: output/timetable.json is missing.")
     data = json.loads(out.read_text(encoding="utf-8"))
-    DOCS.mkdir(exist_ok=True)
-    src = DOCS / "report.html"
+    pdf.parent.mkdir(parents=True, exist_ok=True)
+    src = pdf.parent / "report.html"
     src.write_text(build_html(cfg, data), encoding="utf-8")
     browser = next((b for b in BROWSERS if Path(b).exists()), None)
     if not browser:
         sys.exit(f"No Edge or Chrome found. Open {src} in a browser and print it to PDF.")
     subprocess.run([browser, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-                    f"--print-to-pdf={PDF}", src.as_uri()], check=True, capture_output=True, timeout=120)
+                    f"--print-to-pdf={pdf}", src.as_uri()], check=True, capture_output=True, timeout=120)
     src.unlink()
-    print(f"Written: {PDF}")
+    print(f"Written: {pdf}")
 
 
 if __name__ == "__main__":

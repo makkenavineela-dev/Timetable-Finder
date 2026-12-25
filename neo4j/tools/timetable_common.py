@@ -19,7 +19,10 @@ GRIDS = {
           (6, "13:05", "14:00"), (7, "14:55", "15:50"), (8, "15:50", "16:45"), (9, "16:45", "17:40")],
     # tea 09:50-10:20, lunch 13:05-14:00
     "B": [(1, "08:00", "08:55"), (2, "08:55", "09:50"), (3, "10:20", "11:15"), (4, "11:15", "12:10"), (5, "12:10", "13:05"),
-          (6, "14:00", "14:55"), (7, "14:55", "15:50"), (8, "15:50", "16:45")],
+          (6, "14:00", "14:55"), (7, "14:55", "15:50"), (8, "15:50", "16:45"), (9, "16:45", "17:40")],
+    # tea 09:50-10:20, lunch 14:00-14:55 (most cluster C sections of the 5th semester)
+    "C": [(1, "08:00", "08:55"), (2, "08:55", "09:50"), (3, "10:20", "11:15"), (4, "11:15", "12:10"), (5, "12:10", "13:05"),
+          (6, "13:05", "14:00"), (7, "14:55", "15:50"), (8, "15:50", "16:45"), (9, "16:45", "17:40")],
 }
 
 
@@ -181,11 +184,14 @@ MERGE (d)-[:HAS_FACULTY_CLUSTER]->(fc);
         w("MATCH (col:College {id:'BMSCE'})\nUNWIND " + lit([list(d) for d in departments]) + " AS x\n"
           "MERGE (d:Department {id: x[0]})\n  SET d.name = x[1]\nMERGE (col)-[:HAS_DEPARTMENT]->(d);\n")
 
+    # grid is one schedule for every section, or a dict section name -> schedule
+    grid_of = grid if isinstance(grid, dict) else {n: grid for n in sections}
     w(f"""
 // ---------- 2. Sections, and the bell schedule (time grid) they follow ----------
 
-MATCH (sem:Semester {{id:{lit(sem_id)}}}), (fc:FacultyCluster {{id:{lit(cluster_id)}}}), (g:TimeGrid {{id:{lit(grid)}}})
-UNWIND {lit([[sec_id(n), n, c] for n, c in sections.items()])} AS s
+MATCH (sem:Semester {{id:{lit(sem_id)}}}), (fc:FacultyCluster {{id:{lit(cluster_id)}}})
+UNWIND {lit([[sec_id(n), n, c, grid_of[n]] for n, c in sections.items()])} AS s
+MATCH (g:TimeGrid {{id: s[3]}})
 MERGE (sec:Section {{id: s[0]}})
   SET sec.name = s[1], sec.code = s[2], sec.wef = date({lit(wef)})
 MERGE (sem)-[:HAS_SECTION]->(sec)
@@ -249,7 +255,7 @@ MERGE (sec)-[:FOLLOWS]->(g);
       "MERGE (a)-[:HAS_BATCH]->(b)\nMERGE (b)-[:ASSIGNED_TO]->(f);\n")
 
     w("\n// ---------- 8. Classes: lectures, tutorials, labs, elective slots and activities ----------\n"
-      f"// type: L lecture, T tutorial, P lab, A activity. Periods are of time grid {grid}.\n"
+      f"// type: L lecture, T tutorial, P lab, A activity. Periods are of the time grid each section follows.\n"
       "// A lab is taken by every batch with its own faculty.\n")
     for sec, items in classes.items():
         w(f"\n// {sec} [{sections[sec]}] - {len(items)} sessions\n")

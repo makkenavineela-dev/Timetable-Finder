@@ -6,6 +6,7 @@
   'use strict';
   var API = ((window.TT_CONFIG || {}).API_URL || '').replace(/\/$/, '');
   var enc = encodeURIComponent;
+  function semQ(sem) { return sem ? '?sem=' + enc(sem) : ''; }
 
   /* ------------------------------------------------------------------ Remote */
   function request(path, options) {
@@ -84,7 +85,22 @@
     editStatus: function () { return get('/api/edit/status'); },
     courseList: function () { return get('/api/edit/courses'); },
     save: function (what, data) { return send('POST', '/api/edit/' + what, data); },
-    remove: function (what, id) { return send('DELETE', '/api/edit/' + what + '/' + enc(id)); }
+    remove: function (what, id) { return send('DELETE', '/api/edit/' + what + '/' + enc(id)); },
+    // Generate timetable tab (the CP-SAT generator in the generator folder)
+    generator: {
+      // every call works on one semester (sem = '6', '4', ...); the server picks one when sem is empty
+      semesters: function () { return get('/api/generator/semesters'); },
+      addSemester: function (year, number, from) { return send('POST', '/api/generator/semesters', { year: year, number: number, from: from }); },
+      status: function (sem) { return get('/api/generator/status' + semQ(sem)); },
+      config: function (sem) { return get('/api/generator/config' + semQ(sem)); },
+      saveConfig: function (sem, config) { return send('POST', '/api/generator/config' + semQ(sem), config); },
+      reloadRooms: function () { return send('POST', '/api/generator/rooms/reload', {}); },
+      run: function (sem, mode, config) { return send('POST', '/api/generator/run' + semQ(sem), { mode: mode, config: config }); },
+      result: function (sem) { return get('/api/generator/result' + semQ(sem)); },
+      publish: function (sem, remove) { return send('POST', '/api/generator/publish' + semQ(sem), { remove: !!remove }); },
+      report: function (sem) { return send('POST', '/api/generator/report' + semQ(sem), {}); },
+      downloadUrl: function (sem, file) { return API + '/api/generator/download/' + enc(file) + semQ(sem); }
+    }
   };
 
   /* ------------------------------------------------------------------- Local */
